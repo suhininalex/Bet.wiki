@@ -34,12 +34,13 @@
 * Проверка легальности события
 * Просмотр баланса
 
-## Обобщенная диаграмма прецедентов
+**Обобщенная диаграмма прецедентов**
+
 ![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/user.png?raw=true)
 ![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/company.png?raw=true)
 ![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/etmaker.png?raw=true)
 
-Текстовое описание с альтернативами:
+**Текстовое описание с альтернативами:**
 
 ### 1. Пользователь
 **1.1. Пополнение средств**
@@ -224,3 +225,10 @@
 Развернуть приложение не сервере GlassFish:
 
     asadmin deploy EjbBet-1.0-SNAPSHOT.war
+
+Также приложение можно развернуть используя удаленный интерфейс GlassFish.
+
+## Инструкция пользователя
+
+
+## Выводы
