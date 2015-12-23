@@ -230,6 +230,19 @@
 
 ## Инструкция пользователя
 
+Окно регистрации. Можно выбрать тип пользователя (компания или пользователь):
+
+![](https://raw.githubusercontent.com/suhininalex/Bet/master/shots/signup.bmp)
+
+Главное окно пользователя:
+
+![](https://raw.githubusercontent.com/suhininalex/Bet/master/shots/usermain.JPG)
+
+Окно просмотра ставок пользователя. Можно также фильтровать список по статусу. Для этого необходимо установить checkbox.
+
+![](https://raw.githubusercontent.com/suhininalex/Bet/master/shots/userbets.JPG)
+
+
 
 ## Выводы
 
