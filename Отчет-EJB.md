@@ -34,6 +34,11 @@
 * Проверка легальности события
 * Просмотр баланса
 
+## Обобщенная диаграмма прецедентов
+![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/user.png?raw=true)
+![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/company.png?raw=true)
+![](https://github.com/suhininalex/Bet/blob/master/docs/usecases/etmaker.png?raw=true)
+
 Текстовое описание с альтернативами:
 
 ### 1. Пользователь
